@@ -30,4 +30,4 @@
 1. {}안에 if문 대시 삼항 연산자   
 1. AND(&&) : 특정 조건을 만족할 때 렌더링
 1. OR(||) : 특정 값이 undefined이면 렌더링   
-1. self-closing : ex)<input />
+1. self-closing : ex)<div />
