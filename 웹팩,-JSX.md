@@ -30,4 +30,11 @@
 1. {}안에 if문 대시 삼항 연산자   
 1. AND(&&) : 특정 조건을 만족할 때 렌더링
 1. OR(||) : 특정 값이 undefined이면 렌더링   
-1. self-closing : ex) '<aaa />'
+1. self-closing
+
+# const,let,var   
+
+var은 scope(해당 값을 사용할 수 있는 코드 영역)가 함수 단위   
+const, let은 블록 단위   
+* const는 한번 지정하고 나면 변경이 불가능   
+* let은 동적인 값을 담을 수 있는 변수를 선언할 때 사용
